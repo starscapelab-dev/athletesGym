@@ -59,7 +59,7 @@
                         </tr>
                         <tr>
                             <td style="padding-right: 20px; vertical-align: top;">Friday:</td>
-                            <td>6:00 am to 11:00 am<br>1:00 pm to 12:00 am</td>
+                            <td>6:00 am to 11:00 am<br>1:00 pm to 10:00 pm</td>
                         </tr>
                     </tbody>
                 </table>
